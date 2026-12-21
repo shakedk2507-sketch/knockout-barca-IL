@@ -1,4 +1,4 @@
-# נוקאאוט 433
+# נוקאאוט 
 
 ## הרצה מקומית
 1. `cp .env.example .env.local` ולמלא URL ו-anon key (Supabase → Project Settings → API). לא להשתמש ב-service_role.
