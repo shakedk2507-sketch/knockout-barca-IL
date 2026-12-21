@@ -1,0 +1,19 @@
+:root{--bg:#0c1a3a;--card:#152755;--line:#2c4380;--gold:#e9bd4a;--text:#f5f7ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Heebo,sans-serif}
+main{max-width:1150px;margin:auto;padding:16px}h1{font-size:clamp(3rem,14vw,7rem);font-weight:900;line-height:.95;margin:0;color:var(--gold)}
+header p{margin:4px 0 16px}a{color:var(--gold)}
+input,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px}
+button{cursor:pointer}button:disabled{cursor:default;opacity:.75}:focus-visible{outline:3px solid var(--gold)}
+form{display:grid;gap:8px;max-width:340px}nav{display:flex;gap:8px;margin:20px 0}
+nav [aria-pressed=true]{background:var(--gold);color:var(--bg);font-weight:900}
+.hero{max-width:560px}.match{border-top:2px solid var(--line);padding:8px 0;margin-bottom:14px}
+.match.open{border-color:var(--gold)}.match small,.match footer{font-size:.8rem;opacity:.8}
+.match>button{position:relative;display:flex;align-items:center;gap:8px;width:100%;margin:5px 0;overflow:hidden;text-align:start}
+.match>button>*{position:relative}.match>button>i{position:absolute;inset-block:0;inset-inline-start:0;background:#e9bd4a30}
+.match>button.mine{border:2px solid var(--gold)}.match>button.winner{background:#1d6b4a}
+.face,.club{display:grid;place-items:center;flex:none;object-fit:cover;width:42px;height:42px;border-radius:50%;background:var(--line)}
+.club{width:24px;height:24px;font-size:.6rem;object-fit:contain}.name{flex:1}.name em{display:block;font-size:.75rem;color:var(--gold)}
+.bracket{display:grid;gap:16px}.bracket section>div{display:flex;flex-direction:column;justify-content:space-around;height:100%}
+@media(min-width:900px){.bracket{grid-template-columns:repeat(4,minmax(0,1fr))}}
+table{width:100%;border-collapse:collapse}th,td{text-align:start;padding:10px;border-bottom:1px solid var(--line)}
+.settings{display:grid;gap:10px}.actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.log{padding:0;list-style:none;overflow-x:auto;direction:ltr}
